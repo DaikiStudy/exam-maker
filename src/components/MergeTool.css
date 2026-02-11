@@ -1,0 +1,264 @@
+.merge-tool {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.merge-title {
+  margin: 0 0 4px;
+  font-size: 1.25rem;
+  color: #E65100;
+}
+
+.merge-desc {
+  margin: 0 0 20px;
+  font-size: 0.85rem;
+  color: #888;
+  line-height: 1.5;
+}
+
+.merge-import-section {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.merge-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.merge-btn-import {
+  background: #7C4DFF;
+  color: #fff;
+}
+
+.merge-btn-import:hover {
+  background: #651FFF;
+}
+
+.merge-btn-merge {
+  background: #E65100;
+  color: #fff;
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  margin-top: 12px;
+}
+
+.merge-btn-merge:hover {
+  background: #BF360C;
+}
+
+.merge-btn-copy {
+  background: #4CAF50;
+  color: #fff;
+}
+
+.merge-btn-copy:hover {
+  background: #43A047;
+}
+
+.merge-btn-undo {
+  background: none;
+  border: 1px solid #7C4DFF;
+  color: #7C4DFF;
+}
+
+.merge-btn-undo:hover {
+  background: #EDE7F6;
+}
+
+.merge-btn-pdf {
+  background: #E65100;
+  color: #fff;
+}
+
+.merge-btn-pdf:hover {
+  background: #BF360C;
+}
+
+.merge-output-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.merge-files {
+  margin-top: 16px;
+}
+
+.merge-files-title {
+  font-size: 0.95rem;
+  color: #333;
+  margin: 0 0 8px;
+}
+
+.merge-files-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.merge-file-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: #FFF3E0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.merge-file-name {
+  flex: 1;
+  font-weight: 500;
+  color: #333;
+  word-break: break-all;
+}
+
+.merge-file-count {
+  color: #E65100;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.merge-file-remove {
+  background: none;
+  border: none;
+  color: #e53935;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+
+.merge-files-total {
+  margin: 8px 0 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.merge-stats {
+  margin-top: 20px;
+  padding: 16px;
+  background: #F3E5F5;
+  border-radius: 10px;
+}
+
+.merge-stats-title {
+  font-size: 0.95rem;
+  color: #6A1B9A;
+  margin: 0 0 12px;
+}
+
+.merge-stats-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.merge-stats-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto;
+  gap: 4px 12px;
+  padding: 10px 12px;
+  background: #fff;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.merge-stats-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.merge-stats-count {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #6A1B9A;
+  text-align: right;
+}
+
+.merge-stats-bar-wrap {
+  grid-column: 1 / -1;
+  height: 6px;
+  background: #E1BEE7;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.merge-stats-bar {
+  height: 100%;
+  background: #AB47BC;
+  border-radius: 3px;
+  transition: width 0.3s;
+}
+
+.merge-stats-numbers {
+  grid-column: 1 / -1;
+  font-size: 0.75rem;
+  color: #888;
+  line-height: 1.4;
+}
+
+.merge-output {
+  margin-top: 20px;
+}
+
+.merge-output-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.merge-output-title {
+  font-size: 0.95rem;
+  color: #333;
+  margin: 0;
+}
+
+.merge-output-text {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.85rem;
+  line-height: 1.7;
+  background: #FFFDE7;
+  resize: vertical;
+  box-sizing: border-box;
+  color: #333;
+}
+
+.merge-output-text:focus {
+  outline: none;
+  border-color: #E65100;
+  box-shadow: 0 0 0 2px rgba(230, 81, 0, 0.15);
+}
+
+@media (max-width: 600px) {
+  .merge-tool {
+    padding: 16px;
+  }
+
+  .merge-output-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

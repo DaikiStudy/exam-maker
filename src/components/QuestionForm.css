@@ -1,0 +1,238 @@
+.qform {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.qform-title {
+  margin: 0 0 4px;
+  font-size: 1.25rem;
+  color: #1976D2;
+}
+
+.qform-desc {
+  margin: 0 0 16px;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.qform-proxy-section {
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #FFF8E1;
+  border-radius: 8px;
+  border: 1px solid #FFE082;
+}
+
+.qform-proxy-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #555;
+  cursor: pointer;
+}
+
+.qform-proxy-toggle input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.qform-proxy-input {
+  margin-top: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #FFB300;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.qform-proxy-input:focus {
+  outline: none;
+  border-color: #FF8F00;
+  box-shadow: 0 0 0 2px rgba(255, 143, 0, 0.15);
+}
+
+.qform-drafts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.qform-draft {
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 16px;
+  background: #FAFAFA;
+}
+
+.qform-draft-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.qform-draft-badge {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #1976D2;
+}
+
+.qform-draft-remove {
+  background: none;
+  border: none;
+  color: #e53935;
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.qform-draft-remove:hover {
+  text-decoration: underline;
+}
+
+.qform-row {
+  margin-bottom: 12px;
+}
+
+.qform-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+  font-size: 0.85rem;
+  color: #333;
+}
+
+.qform-number {
+  width: 120px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.qform-textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  resize: vertical;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.qform-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.qform-choice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qform-choice-label {
+  font-weight: 600;
+  color: #555;
+  min-width: 20px;
+}
+
+.qform-choice-input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.qform-choice-remove {
+  background: none;
+  border: none;
+  color: #e53935;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.qform-choice-remove:hover {
+  background: #ffebee;
+}
+
+.qform-add-choice {
+  margin-top: 6px;
+  background: none;
+  border: 1px dashed #90CAF9;
+  color: #1976D2;
+  padding: 4px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.qform-add-choice:hover {
+  background: #E3F2FD;
+}
+
+.qform-add-draft {
+  margin-top: 12px;
+  width: 100%;
+  background: #E3F2FD;
+  border: 2px dashed #90CAF9;
+  color: #1976D2;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.qform-add-draft:hover {
+  background: #BBDEFB;
+}
+
+.qform-actions {
+  margin-top: 16px;
+}
+
+.qform-submit {
+  width: 100%;
+  background: #1976D2;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.qform-submit:hover {
+  background: #1565C0;
+}
+
+.qform-number:focus,
+.qform-textarea:focus,
+.qform-choice-input:focus {
+  outline: none;
+  border-color: #1976D2;
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.15);
+}
+
+@media (max-width: 600px) {
+  .qform {
+    padding: 16px;
+  }
+
+  .qform-number {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

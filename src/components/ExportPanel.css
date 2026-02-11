@@ -1,0 +1,101 @@
+.export-panel {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.export-title {
+  margin: 0 0 16px;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+.export-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.export-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.export-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.export-btn-copy {
+  background: #4CAF50;
+  color: #fff;
+}
+
+.export-btn-copy:hover:not(:disabled) {
+  background: #43A047;
+}
+
+.export-btn-json-export {
+  background: #FF9800;
+  color: #fff;
+}
+
+.export-btn-json-export:hover:not(:disabled) {
+  background: #F57C00;
+}
+
+.export-btn-json-import {
+  background: #7C4DFF;
+  color: #fff;
+}
+
+.export-btn-json-import:hover:not(:disabled) {
+  background: #651FFF;
+}
+
+.export-preview {
+  margin-top: 8px;
+}
+
+.export-preview-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.export-preview-text {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  background: #FAFAFA;
+  resize: vertical;
+  box-sizing: border-box;
+  color: #333;
+}
+
+@media (max-width: 600px) {
+  .export-panel {
+    padding: 16px;
+  }
+
+  .export-buttons {
+    flex-direction: column;
+  }
+
+  .export-btn {
+    width: 100%;
+  }
+}
